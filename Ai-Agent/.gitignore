@@ -1,0 +1,23 @@
+# 인증 정보 (이메일 계정, 비밀번호, API 키) — 외부 저장소에 올리지 않음
+/config/*
+!/config/.gitkeep
+*.env
+.env.*
+
+# 개인 정보가 담긴 업무 자료
+/workspace/01_Daily_Briefing/email_summery/*
+!/workspace/01_Daily_Briefing/email_summery/.gitkeep
+/workspace/01_Daily_Briefing/메일초안/*
+!/workspace/01_Daily_Briefing/메일초안/.gitkeep
+workspace/03_Reports/*
+!workspace/03_Reports/.gitkeep
+workspace/05_Accounting/*
+!workspace/05_Accounting/.gitkeep
+workspace/06_Kakao/*
+!workspace/06_Kakao/.gitkeep
+/workspace/99_Archive/*
+!/workspace/99_Archive/.gitkeep
+
+# 시스템 파일
+.DS_Store
+Thumbs.db
