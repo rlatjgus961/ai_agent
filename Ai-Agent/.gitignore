@@ -9,8 +9,6 @@
 !/workspace/01_Daily_Briefing/email_summery/.gitkeep
 /workspace/01_Daily_Briefing/메일초안/*
 !/workspace/01_Daily_Briefing/메일초안/.gitkeep
-workspace/03_Reports/*
-!workspace/03_Reports/.gitkeep
 workspace/05_Accounting/*
 !workspace/05_Accounting/.gitkeep
 workspace/06_Kakao/*
